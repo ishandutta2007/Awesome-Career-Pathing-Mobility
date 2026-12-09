@@ -9,7 +9,7 @@
 <div align="center">
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Career-Pathing-Mobility?style=social)](https://github.com/ishandutta2007/Awesome-Career-Pathing-Mobility/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Career-Pathing-Mobility?style=social)](https://github.com/ishandutta2007/Awesome-Career-Pathing-Mobility/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Career-Pathing-Mobility?style=social)](https://github.com/ishandutta2007/Awesome-Career-Pathing-Mobility/network/members)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
@@ -150,25 +150,25 @@ Open-source **career ladders**, **skills taxonomies**, **self-hosted LMS**, and 
 
 ### 🏆 Top Open-Source Repositories (Ranked by Stars)
 
-1. **[Developer Roadmap (`kamranahmedse/developer-roadmap`)](https://github.com/kamranahmedse/developer-roadmap)** [![GitHub stars](https://img.shields.io/github/stars/kamranahmedse/developer-roadmap?style=social&color=white)](https://github.com/kamranahmedse/developer-roadmap/stargazers)
+1. **[Developer Roadmap (`kamranahmedse/developer-roadmap`)](https://github.com/kamranahmedse/developer-roadmap)** [![GitHub_Stars](https://img.shields.io/github/stars/kamranahmedse/developer-roadmap?style=social&color=white)](https://github.com/kamranahmedse/developer-roadmap/stargazers)
    - Interactive role-based and skill-based career roadmaps for software engineering, DevOps, AI/ML, data, and product roles.
-2. **[Odoo HR (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)
+2. **[Odoo HR (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)
    - Modular open-source ERP and HRIS suite with employee skills, appraisals, eLearning, and internal recruitment workflows.
-3. **[Open edX (`openedx/edx-platform`)](https://github.com/openedx/edx-platform)** [![GitHub stars](https://img.shields.io/github/stars/openedx/edx-platform?style=social&color=white)](https://github.com/openedx/edx-platform/stargazers)
+3. **[Open edX (`openedx/edx-platform`)](https://github.com/openedx/edx-platform)** [![GitHub_Stars](https://img.shields.io/github/stars/openedx/edx-platform?style=social&color=white)](https://github.com/openedx/edx-platform/stargazers)
    - Enterprise-grade open-source learning experience platform (LXP/LMS) for scalable workforce upskilling and credentialing.
-4. **[Moodle (`moodle/moodle`)](https://github.com/moodle/moodle)** [![GitHub stars](https://img.shields.io/github/stars/moodle/moodle?style=social&color=white)](https://github.com/moodle/moodle/stargazers)
+4. **[Moodle (`moodle/moodle`)](https://github.com/moodle/moodle)** [![GitHub_Stars](https://img.shields.io/github/stars/moodle/moodle?style=social&color=white)](https://github.com/moodle/moodle/stargazers)
    - World's most widely deployed open-source LMS supporting competency frameworks, learning plans, and Open Badges.
-5. **[Canvas LMS (`instructure/canvas-lms`)](https://github.com/instructure/canvas-lms)** [![GitHub stars](https://img.shields.io/github/stars/instructure/canvas-lms?style=social&color=white)](https://github.com/instructure/canvas-lms/stargazers)
+5. **[Canvas LMS (`instructure/canvas-lms`)](https://github.com/instructure/canvas-lms)** [![GitHub_Stars](https://img.shields.io/github/stars/instructure/canvas-lms?style=social&color=white)](https://github.com/instructure/canvas-lms/stargazers)
    - Modern open-source learning management system with outcome-based skill mastery tracking and LTI integrations.
-6. **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)
+6. **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)
    - Open-source HR & Payroll platform featuring employee skill maps, appraisal cycles, training programs, and internal job openings.
-7. **[Monzo Progression Framework (`monzo/progression-framework`)](https://github.com/monzo/progression-framework)** [![GitHub stars](https://img.shields.io/github/stars/monzo/progression-framework?style=social&color=white)](https://github.com/monzo/progression-framework/stargazers)
+7. **[Monzo Progression Framework (`monzo/progression-framework`)](https://github.com/monzo/progression-framework)** [![GitHub_Stars](https://img.shields.io/github/stars/monzo/progression-framework?style=social&color=white)](https://github.com/monzo/progression-framework/stargazers)
    - Open-source engineering, product, and design career progression framework with clear level expectations.
-8. **[Engineering Ladders (`jorgef/engineeringladders`)](https://github.com/jorgef/engineeringladders)** [![GitHub stars](https://img.shields.io/github/stars/jorgef/engineeringladders?style=social&color=white)](https://github.com/jorgef/engineeringladders/stargazers)
+8. **[Engineering Ladders (`jorgef/engineeringladders`)](https://github.com/jorgef/engineeringladders)** [![GitHub_Stars](https://img.shields.io/github/stars/jorgef/engineeringladders?style=social&color=white)](https://github.com/jorgef/engineeringladders/stargazers)
    - Structured career framework for Software Engineers, Tech Leads, and Engineering Managers across 5 competency axes.
-9. **[Frappe LMS (`frappe/lms`)](https://github.com/frappe/lms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/lms?style=social&color=white)](https://github.com/frappe/lms/stargazers)
+9. **[Frappe LMS (`frappe/lms`)](https://github.com/frappe/lms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/lms?style=social&color=white)](https://github.com/frappe/lms/stargazers)
    - Lightweight, self-hosted open-source learning management system for internal upskilling cohorts and certifications.
-10. **[Tabiya Open Taxonomy (`tabiya-tech/taxonomy-model-application`)](https://github.com/tabiya-tech/taxonomy-model-application)** [![GitHub stars](https://img.shields.io/github/stars/tabiya-tech/taxonomy-model-application?style=social&color=white)](https://github.com/tabiya-tech/taxonomy-model-application/stargazers)
+10. **[Tabiya Open Taxonomy (`tabiya-tech/taxonomy-model-application`)](https://github.com/tabiya-tech/taxonomy-model-application)** [![GitHub_Stars](https://img.shields.io/github/stars/tabiya-tech/taxonomy-model-application?style=social&color=white)](https://github.com/tabiya-tech/taxonomy-model-application/stargazers)
     - Open-source skills and occupation taxonomy management platform built on **ESCO** and **O*NET** standards.
 
 ---
