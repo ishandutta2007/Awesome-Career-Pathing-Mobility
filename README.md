@@ -1,28 +1,19 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Career Pathing &amp; Internal Talent Mobility Banner" width="100%" />
+</p>
+
 # Awesome-Career-Pathing-Mobility
 
 ## Top Career Pathing & Internal Talent Mobility Ecosystem
 
-
-
 <div align="center">
 
-
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![Awesome](https://awesome.re)](https://github.com)
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Career-Pathing-Mobility?style=social)](https://github.com/ishandutta2007/Awesome-Career-Pathing-Mobility/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Career-Pathing-Mobility?style=social)](https://github.com/ishandutta2007/Awesome-Career-Pathing-Mobility/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -118,7 +109,7 @@ This repository tracks the end-to-end career pathing, skills ontology, and inter
 
 
 
-> The global Talent Management, Skills Intelligence, and Learning Experience Platform (LXP) market exceeds **$18 billion** annually and is undergoing rapid AI-driven consolidation as enterprises prioritize **internal redeployment** over costly external hiring. AI talent intelligence pioneers (**Eightfold AI**, **Gloat**) and career architecture specialists (**Fuel50**, **TalentGuard**, and **Hitch**, acquired by ServiceNow) compete alongside modern people platforms (**Deel**, **Lattice**, **Culture Amp**) and upskilling leaders (**Degreed**, **360Learning**)—while engineering organizations increasingly open-source their career leveling frameworks and build on **ESCO**, **Open Badges**, and **Moodle / Open edX**.
+> The global Talent Management, Skills Intelligence, and Learning Experience Platform (LXP) market exceeds **$18 billion** annually and is **moderately fragmented**—far from a winner-take-all monopoly—as enterprises prioritize **internal redeployment** over costly external hiring. AI talent intelligence pioneers (**Eightfold AI**, **Gloat**) and career architecture specialists (**Fuel50**, **TalentGuard**, and **Hitch**, acquired by ServiceNow) compete alongside modern people platforms (**Deel**, **Lattice**, **Culture Amp**) and upskilling leaders (**Degreed**, **360Learning**)—while engineering organizations increasingly open-source their career leveling frameworks and build on **ESCO**, **Open Badges**, and **Moodle / Open edX**.
 
 
 
@@ -149,3 +140,63 @@ Below is a detailed comparison of commercial SaaS platforms for Career Pathing, 
 | **[Culture Amp](https://cultureamp.com)** | **$1.5B Valuation** ($260M+ raised, Series F unicorn) | 💛 Employee experience, performance, and development platform featuring **Career Paths**, competency frameworks, growth conversations, and engagement analytics. | Visual career pathing, role expectations, Individual Development Plans (IDPs) & 360 reviews | **~$9–$14/employee/month** (Perform & Develop modules) | **No self-serve free trial or permanent free tier**; interactive product tour & 1:1 demo |
 
 | **[Gloat](https://gloat.com)** | **~$1B+ Valuation** ($190M+ raised, Series D unicorn) | 🚀 Pioneer of the AI **Internal Talent Marketplace** and **Skills Foundation**, connecting employees to internal full-time roles, part-time gigs, mentorships, and career paths. | AI Talent Marketplace, Workforce Intelligence, dynamic career pathing & project matching | **~$100,000+/year** (Six-figure enterprise annual contract based on headcount) | **No self-serve free trial or permanent free tier**; tailored enterprise ROI assessment & platform demo |
+
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+Open-source **career ladders**, **skills taxonomies**, **self-hosted LMS**, and **HRIS competency cores** for building transparent career progression and internal mobility systems.
+
+### 🏆 Top Open-Source Repositories (Ranked by Stars)
+
+1. **[Developer Roadmap (`kamranahmedse/developer-roadmap`)](https://github.com/kamranahmedse/developer-roadmap)** [![GitHub stars](https://img.shields.io/github/stars/kamranahmedse/developer-roadmap?style=social&color=white)](https://github.com/kamranahmedse/developer-roadmap/stargazers)
+   - Interactive role-based and skill-based career roadmaps for software engineering, DevOps, AI/ML, data, and product roles.
+2. **[Odoo HR (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)
+   - Modular open-source ERP and HRIS suite with employee skills, appraisals, eLearning, and internal recruitment workflows.
+3. **[Open edX (`openedx/edx-platform`)](https://github.com/openedx/edx-platform)** [![GitHub stars](https://img.shields.io/github/stars/openedx/edx-platform?style=social&color=white)](https://github.com/openedx/edx-platform/stargazers)
+   - Enterprise-grade open-source learning experience platform (LXP/LMS) for scalable workforce upskilling and credentialing.
+4. **[Moodle (`moodle/moodle`)](https://github.com/moodle/moodle)** [![GitHub stars](https://img.shields.io/github/stars/moodle/moodle?style=social&color=white)](https://github.com/moodle/moodle/stargazers)
+   - World's most widely deployed open-source LMS supporting competency frameworks, learning plans, and Open Badges.
+5. **[Canvas LMS (`instructure/canvas-lms`)](https://github.com/instructure/canvas-lms)** [![GitHub stars](https://img.shields.io/github/stars/instructure/canvas-lms?style=social&color=white)](https://github.com/instructure/canvas-lms/stargazers)
+   - Modern open-source learning management system with outcome-based skill mastery tracking and LTI integrations.
+6. **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)
+   - Open-source HR & Payroll platform featuring employee skill maps, appraisal cycles, training programs, and internal job openings.
+7. **[Monzo Progression Framework (`monzo/progression-framework`)](https://github.com/monzo/progression-framework)** [![GitHub stars](https://img.shields.io/github/stars/monzo/progression-framework?style=social&color=white)](https://github.com/monzo/progression-framework/stargazers)
+   - Open-source engineering, product, and design career progression framework with clear level expectations.
+8. **[Engineering Ladders (`jorgef/engineeringladders`)](https://github.com/jorgef/engineeringladders)** [![GitHub stars](https://img.shields.io/github/stars/jorgef/engineeringladders?style=social&color=white)](https://github.com/jorgef/engineeringladders/stargazers)
+   - Structured career framework for Software Engineers, Tech Leads, and Engineering Managers across 5 competency axes.
+9. **[Frappe LMS (`frappe/lms`)](https://github.com/frappe/lms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/lms?style=social&color=white)](https://github.com/frappe/lms/stargazers)
+   - Lightweight, self-hosted open-source learning management system for internal upskilling cohorts and certifications.
+10. **[Tabiya Open Taxonomy (`tabiya-tech/taxonomy-model-application`)](https://github.com/tabiya-tech/taxonomy-model-application)** [![GitHub stars](https://img.shields.io/github/stars/tabiya-tech/taxonomy-model-application?style=social&color=white)](https://github.com/tabiya-tech/taxonomy-model-application/stargazers)
+    - Open-source skills and occupation taxonomy management platform built on **ESCO** and **O*NET** standards.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Career-Pathing-Mobility&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Career-Pathing-Mobility&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Career-Pathing-Mobility**! 🙏
+
+If you found this curated directory helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize your own career-pathing & skills-mobility stack
+- 📢 **Share** it with your HR, People Ops, and Engineering Leadership teams
+- ☕ **Buy me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request.
+
+---
+
+## ⚖️ Disclaimer
+
+All product names, logos, valuations, and pricing estimates are for informational purposes only and belong to their respective owners.
